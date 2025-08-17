@@ -50,7 +50,7 @@ android {
         namespace 'com.russia.game'
         applicationId "com.russia.game"
         versionName "1000 beta"
-        versionCode 1000
+        versionCode 1234
 
         multiDexEnabled = true
 
